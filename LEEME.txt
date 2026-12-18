@@ -1,0 +1,11 @@
+MuScriptor APK (envoltorio de la web https://muscriptor.kyutai.org)
+
+OPCION A - Sin instalar nada (GitHub):
+1. Crea un repositorio nuevo en github.com (puede ser privado).
+2. Sube TODO el contenido de esta carpeta (incluida la carpeta oculta .github).
+3. Ve a la pestaña Actions > "Build APK" > espera a que termine (unos 3-5 min).
+4. Abre la ejecucion terminada y descarga el artefacto "muscriptor-apk" (zip con app-debug.apk).
+5. En el telefono: descomprime, abre el APK y permite "instalar apps desconocidas".
+
+OPCION B - Android Studio:
+Abre esta carpeta como proyecto y pulsa Build > Build APK(s).
